@@ -1,0 +1,112 @@
+[2026-06-11T20:07:19.923Z] ═══════════════════════════════════════════════
+[2026-06-11T20:07:19.925Z]   AI Job Application Agent — Starting
+[2026-06-11T20:07:19.926Z]   URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Sr-Mgr-Test-Engineering_R57441
+[2026-06-11T20:07:19.927Z]   Session ID: session_1781208438035_0ybbj
+[2026-06-11T20:07:19.927Z]   Job ID: job_1781208438035_v3hl6
+[2026-06-11T20:07:19.928Z] ═══════════════════════════════════════════════
+[2026-06-11T20:07:21.440Z] [step 1] Navigating to job URL...
+[2026-06-11T20:07:22.935Z] [step 1] Waiting for SPA stabilisation (5s)...
+[2026-06-11T20:07:27.966Z] [step 1] Navigate complete: "Senior Manager Test Engineer"
+[2026-06-11T20:07:27.968Z] [step 1] Final URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Sr-Mgr-Test-Engineering_R57441
+[2026-06-11T20:07:28.761Z] Screenshot saved: screenshots/01_initial.png
+[2026-06-11T20:07:28.776Z] HTML saved: html/01_initial.html
+[2026-06-11T20:07:28.777Z] [step 2] Checking for cookie banner...
+[2026-06-11T20:07:28.957Z] [step 2] Cookies accepted — clicked: "Accept Cookies"
+[2026-06-11T20:07:29.970Z] [step 3] Waiting for page to render...
+[2026-06-11T20:07:31.059Z] [step 3] Page rendered successfully
+[2026-06-11T20:07:31.172Z] [step 4] Detecting ATS...
+[2026-06-11T20:07:31.186Z] [step 4] ATS Detected: WORKDAY
+[2026-06-11T20:07:34.744Z] [step 5] Looking for Apply button...
+[2026-06-11T20:07:34.782Z] [actions] Clicking Apply button: text=Apply
+[2026-06-11T20:07:37.001Z] [step 5] Apply clicked — waiting for next page...
+[2026-06-11T20:07:42.119Z] [step 2] No cookie banner found — skipping
+[2026-06-11T20:07:42.120Z] [step 3] Waiting for page to render...
+[2026-06-11T20:07:43.159Z] [step 3] Page rendered successfully
+[2026-06-11T20:07:43.739Z] Screenshot saved: screenshots/02_after_apply_click.png
+[2026-06-11T20:07:43.761Z] HTML saved: html/02_after_apply_click.html
+[2026-06-11T20:07:43.762Z] 
+[step 6] ════ Page Loop Iteration 1 ════
+[2026-06-11T20:07:43.765Z] [step 3] Waiting for page to render...
+[2026-06-11T20:07:44.809Z] [step 3] Page rendered successfully
+[2026-06-11T20:07:44.868Z] 
+─── PAGE CONTENT (first 3000 chars) ───────────────────────────────────
+[2026-06-11T20:07:44.870Z] Skip to main content
+Sign In
+Careers
+Search for Jobs
+Tell us About You
+Senior Manager Test Engineer page is loaded
+Senior Manager Test Engineer
+Apply
+locations
+Bangalore, India
+time type
+Full time
+posted on
+Posted 9 Days Ago
+job requisition id
+R57441
+Company Overview
+
+At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future.
+
+
+Department Overview
+Motorola Solutions is a global leader in public safety and enterprise security. We provide mission-critical communication and data solutions that help our customers make the world safer and more productive.
+
+Job Description
+
+POSITION OVERVIEW
+
+We are seeking a dynamic and experienced Quality Assurance (QA) Manager to lead our dedicated QA team. In this role, you will be responsible for defining our testing strategy, managing the QA team, and ensuring our products achieve the highest standards of quality. You will collaborate closely with development, product management, and other cross-functional teams to embed quality throughout the product lifecycle and drive continuous improvement.
+
+KEY RESPONSIBILITIES
+
+Leadership & Team Management:
+
+Lead, mentor, and manage the daily operations of the QA team, fostering a collaborative and high-performance culture.
+
+Conduct team performance reviews, provide constructive feedback, and identify opportunities for professional development and training.
+
+Forecast and allocate QA resources, including personnel, environments, and tools, to meet project deadlines.
+
+Strategy & Process Improvement:
+
+Develop, implement, and own the master test strategy, quality standards, and QA processes across the organization.
+
+Establish and enforce quality gates throughout the Software Development Lifecycle (SDLC), from requirements review to release validation.
+
+Lead root cause analysis for quality issues and implement corrective and preventive actions to enhance product reliability.
+
+Stay current with industry trends and new technologies to continuously improve the team's tools and methodologies.
+
+Test Planning & Execution:
+
+Oversee the creation and execution of comprehensive test plans, including scope, coverage goals, and entry/exit criteria for both manual and automated testing.
+
+Perform risk assessments to identify quality risks and drive mitigation strategies, prioritizing critical user flows and compliance requirements.
+
+Ensure all product releases meet defined quality criteria and provide final quality sign-off based on KPIs and risk analysis.
+
+Technical & Environment Management:
+
+Manage the QA test environments, including installing, upgrading, and maintai
+[2026-06-11T20:07:44.872Z] ────────────────────────────────────────────────────────────────────────
+
+[2026-06-11T20:07:44.877Z] [step 6] Detected page state: APPLICATION
+[2026-06-11T20:07:45.443Z] Screenshot saved: screenshots/1_state_application.png
+[2026-06-11T20:07:45.463Z] HTML saved: html/1_state_application.html
+[2026-06-11T20:07:45.476Z] [step 6] APPLICATION form — starting field extraction
+[2026-06-11T20:07:45.480Z] [handler] APPLICATION state — extracting and filling fields
+[2026-06-11T20:07:46.011Z] Screenshot saved: screenshots/1_before_fill.png
+[2026-06-11T20:07:46.056Z] HTML saved: html/1_before_fill.html
+[2026-06-11T20:07:46.073Z] [step 5] Extracting form fields...
+[2026-06-11T20:07:46.112Z] [step 5] Found 0 fields
+[2026-06-11T20:07:46.131Z] [step 5] No fields found on this page
+[2026-06-11T20:07:46.133Z] [step 6] No fields found — may be transitioning
+[2026-06-11T20:07:48.142Z] [step 6] Looking for Next/Continue/Submit button...
+[2026-06-11T20:07:48.248Z] [step 6] No next button on APPLICATION page — may be complete
+[2026-06-11T20:07:48.810Z] Screenshot saved: screenshots/final_page.png
+[2026-06-11T20:07:48.832Z] HTML saved: html/final_page.html
+[2026-06-11T20:07:48.850Z] 
+✅ Pipeline complete — pages: 1, fields: 0

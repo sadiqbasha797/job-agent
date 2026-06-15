@@ -1,0 +1,23 @@
+{
+  "name": "job-application-bot",
+  "version": "1.0.0",
+  "description": "AI-powered job application automation agent",
+  "type": "module",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js",
+    "dev": "node --watch api/server.js",
+    "apply": "node agent/apply.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "openai": "^6.42.0",
+    "playwright": "^1.60.0"
+  }
+}

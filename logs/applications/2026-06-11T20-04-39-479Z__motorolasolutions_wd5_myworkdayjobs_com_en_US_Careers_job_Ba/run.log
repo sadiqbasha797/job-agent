@@ -1,0 +1,19 @@
+[2026-06-11T20:04:39.486Z] ═══════════════════════════════════════════════
+[2026-06-11T20:04:39.488Z]   AI Job Application Agent — Starting
+[2026-06-11T20:04:39.489Z]   URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T20:04:39.490Z]   Session ID: session_1781208279484_1blyp
+[2026-06-11T20:04:39.491Z]   Job ID: job_1781208279484_yp85q
+[2026-06-11T20:04:39.491Z] ═══════════════════════════════════════════════
+[2026-06-11T20:04:40.594Z] [step 1] Navigating to job URL...
+[2026-06-11T20:05:02.012Z] 
+❌ Fatal error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+Call log:
+[2m  - navigating to "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn", waiting until "domcontentloaded"[22m
+
+[2026-06-11T20:05:02.017Z] page.goto: net::ERR_CONNECTION_TIMED_OUT at https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+Call log:
+[2m  - navigating to "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn", waiting until "domcontentloaded"[22m
+
+    at applyToJob (C:\Users\91798\Desktop\folders\automation-projects\job-application-bot\agent\apply.js:794:20)
+[2026-06-11T20:05:02.343Z] Screenshot saved: screenshots/error_state.png
+[2026-06-11T20:05:02.365Z] HTML saved: html/error_state.html

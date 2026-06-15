@@ -1,0 +1,269 @@
+[2026-06-11T17:52:13.117Z] ═══════════════════════════════════════════════
+[2026-06-11T17:52:13.119Z]   AI Job Application Agent — Starting
+[2026-06-11T17:52:13.120Z]   URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T17:52:13.121Z] ═══════════════════════════════════════════════
+[2026-06-11T17:52:16.108Z] [step 1] Navigating to job URL...
+[2026-06-11T17:52:17.419Z] [step 1] Waiting for SPA stabilisation (5s)...
+[2026-06-11T17:52:22.456Z] [step 1] Navigate complete: "Careers"
+[2026-06-11T17:52:22.458Z] [step 1] Final URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T17:52:22.607Z] Screenshot saved: screenshots/01_initial.png
+[2026-06-11T17:52:22.620Z] HTML saved: html/01_initial.html
+[2026-06-11T17:52:22.621Z] [step 2] Checking for cookie banner...
+[2026-06-11T17:52:22.748Z] [step 2] Cookies accepted — clicked: "Accept Cookies"
+[2026-06-11T17:52:23.752Z] [step 3] Waiting for page to render...
+[2026-06-11T17:52:23.795Z] [step 3] Page rendered successfully
+[2026-06-11T17:52:23.796Z] [step 4] Detecting ATS...
+[2026-06-11T17:52:23.810Z] [step 4] ATS Detected: WORKDAY
+[2026-06-11T17:52:24.829Z] [step 5] Looking for Apply button...
+[2026-06-11T17:52:24.884Z] [actions] No Apply button found — may already be on application page
+[2026-06-11T17:52:24.884Z] 
+[step 6] ════ Page Loop Iteration 1 ════
+[2026-06-11T17:52:24.916Z] 
+─── PAGE CONTENT (first 3000 chars) ───────────────────────────────────
+[2026-06-11T17:52:24.918Z] Skip to main content
+Sign In
+Careers
+Search for Jobs
+Tell us About You
+Back to Job Posting
+Technical Support Engineer(Unix/Linux Administration, networking)
+current step 1 of 6
+Create Account/Sign In
+step 2 of 6
+Autofill with Resume
+step 3 of 6
+My Information
+step 4 of 6
+My Experience
+step 5 of 6
+Application Questions
+step 6 of 6
+Review
+Follow Us
+© 2026 Workday, Inc. All rights reserved.
+[2026-06-11T17:52:24.919Z] ────────────────────────────────────────────────────────────────────────
+
+[2026-06-11T17:52:24.922Z] [step 6] Detected page state: REGISTER
+[2026-06-11T17:52:25.036Z] Screenshot saved: screenshots/1_state_register.png
+[2026-06-11T17:52:25.045Z] HTML saved: html/1_state_register.html
+[2026-06-11T17:52:25.046Z] [step 6] REGISTER page — escalating to human
+[2026-06-11T17:52:25.053Z] [handler] REGISTER state — account creation required
+[2026-06-11T17:52:25.157Z] Screenshot saved: screenshots/state_register.png
+[2026-06-11T17:52:25.169Z] HTML saved: html/state_register.html
+[2026-06-11T19:03:07.359Z] [step 6] Looking for Next/Continue/Submit button...
+[2026-06-11T19:03:08.323Z] 
+[step 6] ════ Page Loop Iteration 2 ════
+[2026-06-11T19:03:08.680Z] 
+─── PAGE CONTENT (first 3000 chars) ───────────────────────────────────
+[2026-06-11T19:03:08.681Z] Skip to main content
+Sign In
+Careers
+Search for Jobs
+Tell us About You
+Back to Job Posting
+Technical Support Engineer(Unix/Linux Administration, networking)
+current step 1 of 6
+Create Account/Sign In
+step 2 of 6
+Autofill with Resume
+step 3 of 6
+My Information
+step 4 of 6
+My Experience
+step 5 of 6
+Application Questions
+step 6 of 6
+Review
+Create Account
+
+Password Requirements:
+
+A lowercase character
+A numeric character
+A special character
+An alphabetic character
+An uppercase character
+A minimum of 8 characters
+Email Address*
+Password*
+Verify New Password*
+
+Privacy policy
+
+Note: You must AGREE to proceed.
+
+APAC Privacy Policy
+
+Australia & New Zealand Privacy Statement
+
+Brazil Práticas de Privacidade
+
+China Privacy Policy
+
+EMEA Privacy Statement
+
+Japan Privacy Policy
+
+Korea Privacy Policy
+
+Latin America Políticas de Privacidad 
+
+United States of America 
+
+Vietnam Privacy Policy  
+ 
+
+As of 25 May 2018, Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation – “GDPR”) has been applied.
+
+This document details the purpose and rules of processing of personal data by Motorola Solutions Group and your rights with regard to that data processing.
+
+Motorola Solutions’ Global Data Privacy Policy can be found here.
+
+INFORMATION ON PROCESSING PERSONAL DATA
+
+I. PERSONAL DATA CONTROLLER
+
+Motorola Solutions Inc. (500 W. Monroe, Chicago, IL 60661 USA) is the data controller for global recruitment portals and HR management programs related to internal administrative, operational, reporting and data collection and storage purposes. The company indicated in the recruitment advertisement (“Company” or “Employer”) is the administrator for recruiting locally, as well as all data transferred from Motorola Solutions Inc. and is managing the Employer's recruitment. A list of Motorola companies with address information is available via the following link. 
+
+To exercise one or more of your rights, please complete the form found here:
+
+To ask a question about these rights or about our Processing of your Personal Data, you can contact us via the following address: privacy1@motorolasolutions.com
+
+Our Global Privacy Policy is available here.
+
+II. PURPOSES AND LEGAL BASIS FOR PROCESSING 
+
+Purpose of personal data processing:
+
+1. Recruitment 
+
+Legal basis for processing:
+
+Taking steps to conclude a contract (Art. 6 paragraph 1 point b of the GDPR; in specific situations, Art. 9 paragraph 2 point b of the GDPR); fulfillment of a legal obligation (Art. 6 paragraph 1 point c of the GDPR in connection with Art. 221 of the Labor Code)
+
+2. Determination, investigation or defense against claims
+
+Legal basis for processing:
+
+Implemented related to the Company's legitimate interests (Art. 6 paragraph 1 point f of the GDPR)
+
+3. Transferring/sharing personal data within the 
+[2026-06-11T19:03:08.682Z] ────────────────────────────────────────────────────────────────────────
+
+[2026-06-11T19:03:08.683Z] [step 6] Detected page state: LOGIN
+[2026-06-11T19:03:09.333Z] Screenshot saved: screenshots/2_state_login.png
+[2026-06-11T19:03:09.343Z] HTML saved: html/2_state_login.html
+[2026-06-11T19:03:09.344Z] [step 6] LOGIN page — escalating to human
+[2026-06-11T19:03:09.345Z] [handler] LOGIN state — human sign-in required
+[2026-06-11T19:03:09.587Z] Screenshot saved: screenshots/state_login.png
+[2026-06-11T19:03:09.601Z] HTML saved: html/state_login.html
+[2026-06-11T19:06:14.220Z] [step 6] Looking for Next/Continue/Submit button...
+[2026-06-11T19:06:14.785Z] 
+[step 6] ════ Page Loop Iteration 3 ════
+[2026-06-11T19:06:15.035Z] 
+─── PAGE CONTENT (first 3000 chars) ───────────────────────────────────
+[2026-06-11T19:06:15.036Z] Skip to main content
+Sign In
+Careers
+Search for Jobs
+Tell us About You
+Back to Job Posting
+Technical Support Engineer(Unix/Linux Administration, networking)
+current step 1 of 6
+Create Account/Sign In
+step 2 of 6
+Autofill with Resume
+step 3 of 6
+My Information
+step 4 of 6
+My Experience
+step 5 of 6
+Application Questions
+step 6 of 6
+Review
+Create Account
+
+Password Requirements:
+
+A lowercase character
+A numeric character
+A special character
+An alphabetic character
+An uppercase character
+A minimum of 8 characters
+Email Address*
+Password*
+Verify New Password*
+
+Privacy policy
+
+Note: You must AGREE to proceed.
+
+APAC Privacy Policy
+
+Australia & New Zealand Privacy Statement
+
+Brazil Práticas de Privacidade
+
+China Privacy Policy
+
+EMEA Privacy Statement
+
+Japan Privacy Policy
+
+Korea Privacy Policy
+
+Latin America Políticas de Privacidad 
+
+United States of America 
+
+Vietnam Privacy Policy  
+ 
+
+As of 25 May 2018, Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation – “GDPR”) has been applied.
+
+This document details the purpose and rules of processing of personal data by Motorola Solutions Group and your rights with regard to that data processing.
+
+Motorola Solutions’ Global Data Privacy Policy can be found here.
+
+INFORMATION ON PROCESSING PERSONAL DATA
+
+I. PERSONAL DATA CONTROLLER
+
+Motorola Solutions Inc. (500 W. Monroe, Chicago, IL 60661 USA) is the data controller for global recruitment portals and HR management programs related to internal administrative, operational, reporting and data collection and storage purposes. The company indicated in the recruitment advertisement (“Company” or “Employer”) is the administrator for recruiting locally, as well as all data transferred from Motorola Solutions Inc. and is managing the Employer's recruitment. A list of Motorola companies with address information is available via the following link. 
+
+To exercise one or more of your rights, please complete the form found here:
+
+To ask a question about these rights or about our Processing of your Personal Data, you can contact us via the following address: privacy1@motorolasolutions.com
+
+Our Global Privacy Policy is available here.
+
+II. PURPOSES AND LEGAL BASIS FOR PROCESSING 
+
+Purpose of personal data processing:
+
+1. Recruitment 
+
+Legal basis for processing:
+
+Taking steps to conclude a contract (Art. 6 paragraph 1 point b of the GDPR; in specific situations, Art. 9 paragraph 2 point b of the GDPR); fulfillment of a legal obligation (Art. 6 paragraph 1 point c of the GDPR in connection with Art. 221 of the Labor Code)
+
+2. Determination, investigation or defense against claims
+
+Legal basis for processing:
+
+Implemented related to the Company's legitimate interests (Art. 6 paragraph 1 point f of the GDPR)
+
+3. Transferring/sharing personal data within the 
+[2026-06-11T19:06:15.041Z] ────────────────────────────────────────────────────────────────────────
+
+[2026-06-11T19:06:15.055Z] [step 6] Detected page state: LOGIN
+[2026-06-11T19:06:16.039Z] Screenshot saved: screenshots/3_state_login.png
+[2026-06-11T19:06:16.082Z] HTML saved: html/3_state_login.html
+[2026-06-11T19:06:16.095Z] [step 6] LOGIN page — escalating to human
+[2026-06-11T19:06:16.099Z] [handler] LOGIN state — human sign-in required
+[2026-06-11T19:06:16.486Z] Screenshot saved: screenshots/state_login.png
+[2026-06-11T19:06:16.510Z] HTML saved: html/state_login.html
+[2026-06-11T19:09:17.644Z] [browser] Browser was closed by user — treating as manual completion
+[2026-06-11T19:09:17.653Z] 
+⚠️  Browser closed by user — pipeline stopped gracefully

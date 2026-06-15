@@ -1,0 +1,23 @@
+[2026-06-11T17:42:43.411Z] ═══════════════════════════════════════════════
+[2026-06-11T17:42:43.413Z]   AI Job Application Agent — Starting
+[2026-06-11T17:42:43.413Z]   URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T17:42:43.414Z] ═══════════════════════════════════════════════
+[2026-06-11T17:42:45.637Z] [step 1] Navigating to job URL...
+[2026-06-11T17:42:49.937Z] [step 1] Page loaded: ""
+[2026-06-11T17:42:49.938Z] [step 1] Final URL:   https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T17:42:50.065Z] Screenshot saved: 01_job_page.png
+[2026-06-11T17:42:50.066Z] [step 2] Detecting ATS...
+[2026-06-11T17:42:50.078Z] [step 2] ATS Detected: WORKDAY
+[2026-06-11T17:42:51.058Z] [step 3] Checking for initial escalation triggers...
+[2026-06-11T17:42:51.281Z] [step 4] Looking for Apply button...
+[2026-06-11T17:42:51.308Z] [actions] No Apply button found — may already be on application page
+[2026-06-11T17:42:51.309Z] [step 5] ── Application Page 1 ──
+[2026-06-11T17:42:51.320Z] [step 5] Extracting form fields...
+[2026-06-11T17:42:51.326Z] [step 5] Found 0 fields
+[2026-06-11T17:42:51.328Z] [step 5] No fields found — checking if form complete...
+[2026-06-11T17:42:51.331Z] [step 5] No fields and no confirmation — stopping
+[2026-06-11T17:42:51.713Z] Screenshot saved: final_page.png
+[2026-06-11T17:42:51.716Z] 
+✅ Application pipeline completed
+[2026-06-11T17:42:51.717Z]    Pages processed: 1
+[2026-06-11T17:42:51.718Z]    Total fields:    0

@@ -1,0 +1,201 @@
+{
+  "name": "AI Job Application Bot",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Start",
+      "type": "n8n-nodes-base.start",
+      "typeVersion": 1,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "updates": ["message"],
+        "additionalFields": {}
+      },
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1,
+      "position": [450, 300],
+      "credentials": {
+        "telegramApi": {
+          "id": "1",
+          "name": "Telegram Bot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "functionCode": "// Extract job URL from Telegram message text\nconst text = items[0].json.message?.text || '';\n\n// Simple URL extraction\nconst urlMatch = text.match(/https?:\\/\\/[^\\s]+/);\nconst jobUrl = urlMatch ? urlMatch[0] : null;\n\nif (!jobUrl) {\n  return [{ json: { error: 'No URL found in message', originalText: text, chatId: items[0].json.message?.chat?.id } }];\n}\n\nreturn [{ json: { job_url: jobUrl, chatId: items[0].json.message?.chat?.id, originalText: text } }];"
+      },
+      "name": "Extract Job URL",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [650, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json[\"job_url\"]}}",
+              "operation": "isNotEmpty"
+            }
+          ]
+        }
+      },
+      "name": "Has URL?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [850, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:3000/apply",
+        "options": {},
+        "bodyParametersUi": {
+          "parameter": []
+        },
+        "jsonParameters": true,
+        "bodyParametersJson": "={\"job_url\": \"{{$json.job_url}}\"}"
+      },
+      "name": "Call Apply API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 3,
+      "position": [1050, 200]
+    },
+    {
+      "parameters": {
+        "chatId": "={{$node[\"Extract Job URL\"].json[\"chatId\"]}}",
+        "text": "🤖 *Application Started!*\n\nI'm now applying to:\n{{$node[\"Extract Job URL\"].json[\"job_url\"]}}\n\nI'll notify you if I need help (CAPTCHA, OTP, etc.).",
+        "additionalFields": {
+          "parse_mode": "Markdown"
+        }
+      },
+      "name": "Send Start Confirmation",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1,
+      "position": [1250, 200],
+      "credentials": {
+        "telegramApi": {
+          "id": "1",
+          "name": "Telegram Bot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "http://localhost:3000/state",
+        "options": {
+          "ignoreHttpStatusErrors": true
+        }
+      },
+      "name": "Get Bot State",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 3,
+      "position": [1050, 450]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json[\"status\"]}}",
+              "operation": "startsWith",
+              "value2": "WAITING_FOR_"
+            }
+          ]
+        }
+      },
+      "name": "Is Waiting?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [1250, 450]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:3000/resume",
+        "options": {},
+        "bodyParametersUi": {
+          "parameter": []
+        },
+        "jsonParameters": true,
+        "bodyParametersJson": "={\"sessionId\": \"{{$node[\"Get Bot State\"].json.sessionId}}\", \"response\": \"{{$node[\"Extract Job URL\"].json.originalText}}\"}"
+      },
+      "name": "Resume Agent",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 3,
+      "position": [1450, 400]
+    },
+    {
+      "parameters": {
+        "chatId": "={{$node[\"Extract Job URL\"].json[\"chatId\"]}}",
+        "text": "⏳ *Input Received*\n\nResuming application session...",
+        "additionalFields": {
+          "parse_mode": "Markdown"
+        }
+      },
+      "name": "Send Resume Confirmation",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1,
+      "position": [1650, 400],
+      "credentials": {
+        "telegramApi": {
+          "id": "1",
+          "name": "Telegram Bot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{$node[\"Extract Job URL\"].json[\"chatId\"]}}",
+        "text": "❌ Please send a valid job URL.\n\nExample:\nhttps://jobs.lever.co/company/job-id",
+        "additionalFields": {}
+      },
+      "name": "Send Error Message",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1,
+      "position": [1450, 550],
+      "credentials": {
+        "telegramApi": {
+          "id": "1",
+          "name": "Telegram Bot"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": {
+      "main": [[{ "node": "Extract Job URL", "type": "main", "index": 0 }]]
+    },
+    "Extract Job URL": {
+      "main": [[{ "node": "Has URL?", "type": "main", "index": 0 }]]
+    },
+    "Has URL?": {
+      "main": [
+        [{ "node": "Call Apply API", "type": "main", "index": 0 }],
+        [{ "node": "Get Bot State", "type": "main", "index": 0 }]
+      ]
+    },
+    "Call Apply API": {
+      "main": [[{ "node": "Send Start Confirmation", "type": "main", "index": 0 }]]
+    },
+    "Get Bot State": {
+      "main": [[{ "node": "Is Waiting?", "type": "main", "index": 0 }]]
+    },
+    "Is Waiting?": {
+      "main": [
+        [{ "node": "Resume Agent", "type": "main", "index": 0 }],
+        [{ "node": "Send Error Message", "type": "main", "index": 0 }]
+      ]
+    },
+    "Resume Agent": {
+      "main": [[{ "node": "Send Resume Confirmation", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": {},
+  "tags": ["job-bot"]
+}

@@ -1,0 +1,133 @@
+[2026-06-11T19:57:45.391Z] ═══════════════════════════════════════════════
+[2026-06-11T19:57:45.392Z]   AI Job Application Agent — Starting
+[2026-06-11T19:57:45.393Z]   URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T19:57:45.394Z]   Session ID: session_1781207865389_4qzjd
+[2026-06-11T19:57:45.394Z]   Job ID: job_1781207865389_todge
+[2026-06-11T19:57:45.395Z] ═══════════════════════════════════════════════
+[2026-06-11T19:57:46.610Z] [step 1] Navigating to job URL...
+[2026-06-11T19:57:47.996Z] [step 1] Waiting for SPA stabilisation (5s)...
+[2026-06-11T19:57:53.053Z] [step 1] Navigate complete: "Careers"
+[2026-06-11T19:57:53.057Z] [step 1] Final URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T19:57:53.212Z] Screenshot saved: screenshots/01_initial.png
+[2026-06-11T19:57:53.229Z] HTML saved: html/01_initial.html
+[2026-06-11T19:57:53.230Z] [step 2] Checking for cookie banner...
+[2026-06-11T19:57:53.392Z] [step 2] Cookies accepted — clicked: "Accept Cookies"
+[2026-06-11T19:57:54.410Z] [step 3] Waiting for page to render...
+[2026-06-11T19:57:55.513Z] [step 3] Page rendered successfully
+[2026-06-11T19:57:55.517Z] [step 4] Detecting ATS...
+[2026-06-11T19:57:55.602Z] [step 4] ATS Detected: WORKDAY
+[2026-06-11T19:57:56.699Z] [step 5] Looking for Apply button...
+[2026-06-11T19:57:56.854Z] [actions] No Apply button found — may already be on application page
+[2026-06-11T19:57:56.855Z] 
+[step 6] ════ Page Loop Iteration 1 ════
+[2026-06-11T19:57:56.856Z] [step 3] Waiting for page to render...
+[2026-06-11T19:57:57.916Z] [step 3] Page rendered successfully
+[2026-06-11T19:57:57.965Z] 
+─── PAGE CONTENT (first 3000 chars) ───────────────────────────────────
+[2026-06-11T19:57:57.967Z] Skip to main content
+Sign In
+Careers
+Search for Jobs
+Tell us About You
+Back to Job Posting
+Technical Support Engineer(Unix/Linux Administration, networking)
+current step 1 of 6
+Create Account/Sign In
+step 2 of 6
+Autofill with Resume
+step 3 of 6
+My Information
+step 4 of 6
+My Experience
+step 5 of 6
+Application Questions
+step 6 of 6
+Review
+Create Account
+
+Password Requirements:
+
+A minimum of 8 characters
+An uppercase character
+An alphabetic character
+A numeric character
+A special character
+A lowercase character
+Email Address*
+Password*
+Verify New Password*
+
+Privacy policy
+
+Note: You must AGREE to proceed.
+
+APAC Privacy Policy
+
+Australia & New Zealand Privacy Statement
+
+Brazil Práticas de Privacidade
+
+China Privacy Policy
+
+EMEA Privacy Statement
+
+Japan Privacy Policy
+
+Korea Privacy Policy
+
+Latin America Políticas de Privacidad 
+
+United States of America 
+
+Vietnam Privacy Policy  
+ 
+
+As of 25 May 2018, Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation – “GDPR”) has been applied.
+
+This document details the purpose and rules of processing of personal data by Motorola Solutions Group and your rights with regard to that data processing.
+
+Motorola Solutions’ Global Data Privacy Policy can be found here.
+
+INFORMATION ON PROCESSING PERSONAL DATA
+
+I. PERSONAL DATA CONTROLLER
+
+Motorola Solutions Inc. (500 W. Monroe, Chicago, IL 60661 USA) is the data controller for global recruitment portals and HR management programs related to internal administrative, operational, reporting and data collection and storage purposes. The company indicated in the recruitment advertisement (“Company” or “Employer”) is the administrator for recruiting locally, as well as all data transferred from Motorola Solutions Inc. and is managing the Employer's recruitment. A list of Motorola companies with address information is available via the following link. 
+
+To exercise one or more of your rights, please complete the form found here:
+
+To ask a question about these rights or about our Processing of your Personal Data, you can contact us via the following address: privacy1@motorolasolutions.com
+
+Our Global Privacy Policy is available here.
+
+II. PURPOSES AND LEGAL BASIS FOR PROCESSING 
+
+Purpose of personal data processing:
+
+1. Recruitment 
+
+Legal basis for processing:
+
+Taking steps to conclude a contract (Art. 6 paragraph 1 point b of the GDPR; in specific situations, Art. 9 paragraph 2 point b of the GDPR); fulfillment of a legal obligation (Art. 6 paragraph 1 point c of the GDPR in connection with Art. 221 of the Labor Code)
+
+2. Determination, investigation or defense against claims
+
+Legal basis for processing:
+
+Implemented related to the Company's legitimate interests (Art. 6 paragraph 1 point f of the GDPR)
+
+3. Transferring/sharing personal data within the 
+[2026-06-11T19:57:57.969Z] ────────────────────────────────────────────────────────────────────────
+
+[2026-06-11T19:57:57.972Z] [step 6] Detected page state: REGISTER
+[2026-06-11T19:57:58.190Z] Screenshot saved: screenshots/1_state_register.png
+[2026-06-11T19:57:58.206Z] HTML saved: html/1_state_register.html
+[2026-06-11T19:57:58.209Z] [step 6] REGISTER page — attempting interactive/auto registration
+[2026-06-11T19:57:58.210Z] [handler] REGISTER state — attempting automatic registration with hardcoded credentials
+[2026-06-11T19:57:58.275Z] [handler] Email filled via: [data-automation-id="email"]
+[2026-06-11T19:57:58.352Z] [handler] Password filled
+[2026-06-11T19:57:58.410Z] [handler] Verify password filled via: [data-automation-id="verifyPassword"]
+[2026-06-11T19:57:58.410Z] [handler] Form filled, attempting auto registration submit...
+[2026-06-11T19:58:04.585Z] [handler] Auto registration failed/stuck — escalating to human
+[2026-06-11T19:58:04.738Z] Screenshot saved: screenshots/state_register.png
+[2026-06-11T19:58:04.758Z] HTML saved: html/state_register.html

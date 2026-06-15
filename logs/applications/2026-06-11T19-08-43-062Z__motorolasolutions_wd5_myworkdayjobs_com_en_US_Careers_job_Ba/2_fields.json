@@ -1,0 +1,120 @@
+[
+  {
+    "label": "How Did You Hear About Us?*",
+    "type": "text",
+    "selector": "#source--source",
+    "required": true,
+    "options": [],
+    "placeholder": "Search"
+  },
+  {
+    "label": "Given Name(s)*",
+    "type": "text",
+    "selector": "#name--legalName--firstName",
+    "required": true,
+    "options": [],
+    "placeholder": ""
+  },
+  {
+    "label": "Family Name*",
+    "type": "text",
+    "selector": "#name--legalName--lastName",
+    "required": true,
+    "options": [],
+    "placeholder": ""
+  },
+  {
+    "label": "Local Given Name(s)",
+    "type": "text",
+    "selector": "#name--legalName--firstNameLocal",
+    "required": false,
+    "options": [],
+    "placeholder": ""
+  },
+  {
+    "label": "Local Family Name",
+    "type": "text",
+    "selector": "#name--legalName--lastNameLocal",
+    "required": false,
+    "options": [],
+    "placeholder": ""
+  },
+  {
+    "label": "Address Line 1*",
+    "type": "text",
+    "selector": "#address--addressLine1",
+    "required": true,
+    "options": [],
+    "placeholder": ""
+  },
+  {
+    "label": "City*",
+    "type": "text",
+    "selector": "#address--city",
+    "required": true,
+    "options": [],
+    "placeholder": ""
+  },
+  {
+    "label": "Postal Code*",
+    "type": "text",
+    "selector": "#address--postalCode",
+    "required": true,
+    "options": [],
+    "placeholder": ""
+  },
+  {
+    "label": "Country Phone Code*",
+    "type": "text",
+    "selector": "#phoneNumber--countryPhoneCode",
+    "required": true,
+    "options": [],
+    "placeholder": "Search"
+  },
+  {
+    "label": "Phone Number*",
+    "type": "text",
+    "selector": "#phoneNumber--phoneNumber",
+    "required": true,
+    "options": [],
+    "placeholder": ""
+  },
+  {
+    "label": "Phone Extension",
+    "type": "text",
+    "selector": "#phoneNumber--extension",
+    "required": false,
+    "options": [],
+    "placeholder": ""
+  },
+  {
+    "label": "Yes",
+    "type": "radio",
+    "selector": "input[name=\"candidateIsPreviousWorker\"]",
+    "required": false,
+    "options": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "label": "I have a preferred name",
+    "type": "checkbox",
+    "selector": "#name--preferredCheck",
+    "required": false,
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "label": "",
+    "type": "checkbox",
+    "selector": "#ngnt9",
+    "required": false,
+    "options": [
+      "true",
+      "false"
+    ]
+  }
+]

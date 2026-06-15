@@ -1,0 +1,60 @@
+[2026-06-11T19:42:53.614Z] ═══════════════════════════════════════════════
+[2026-06-11T19:42:53.616Z]   AI Job Application Agent — Starting
+[2026-06-11T19:42:53.617Z]   URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T19:42:53.618Z]   Session ID: session_1781206972206_hf8p8
+[2026-06-11T19:42:53.618Z]   Job ID: job_1781206972206_gtu2j
+[2026-06-11T19:42:53.619Z] ═══════════════════════════════════════════════
+[2026-06-11T19:42:54.743Z] [step 1] Navigating to job URL...
+[2026-06-11T19:42:56.040Z] [step 1] Waiting for SPA stabilisation (5s)...
+[2026-06-11T19:43:01.123Z] [step 1] Navigate complete: "Careers"
+[2026-06-11T19:43:01.125Z] [step 1] Final URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T19:43:01.333Z] Screenshot saved: screenshots/01_initial.png
+[2026-06-11T19:43:01.355Z] HTML saved: html/01_initial.html
+[2026-06-11T19:43:01.359Z] [step 2] Checking for cookie banner...
+[2026-06-11T19:43:01.546Z] [step 2] Cookies accepted — clicked: "Accept Cookies"
+[2026-06-11T19:43:02.560Z] [step 3] Waiting for page to render...
+[2026-06-11T19:43:02.614Z] [step 3] Page rendered successfully
+[2026-06-11T19:43:02.616Z] [step 4] Detecting ATS...
+[2026-06-11T19:43:02.632Z] [step 4] ATS Detected: WORKDAY
+[2026-06-11T19:43:04.044Z] [step 5] Looking for Apply button...
+[2026-06-11T19:43:04.113Z] [actions] No Apply button found — may already be on application page
+[2026-06-11T19:43:04.115Z] 
+[step 6] ════ Page Loop Iteration 1 ════
+[2026-06-11T19:43:04.176Z] 
+─── PAGE CONTENT (first 3000 chars) ───────────────────────────────────
+[2026-06-11T19:43:04.178Z] Skip to main content
+Sign In
+Careers
+Search for Jobs
+Tell us About You
+Back to Job Posting
+Technical Support Engineer(Unix/Linux Administration, networking)
+current step 1 of 6
+Create Account/Sign In
+step 2 of 6
+Autofill with Resume
+step 3 of 6
+My Information
+step 4 of 6
+My Experience
+step 5 of 6
+Application Questions
+step 6 of 6
+Review
+Follow Us
+© 2026 Workday, Inc. All rights reserved.
+[2026-06-11T19:43:04.180Z] ────────────────────────────────────────────────────────────────────────
+
+[2026-06-11T19:43:04.182Z] [step 6] Detected page state: REGISTER
+[2026-06-11T19:43:04.274Z] Screenshot saved: screenshots/1_state_register.png
+[2026-06-11T19:43:04.294Z] HTML saved: html/1_state_register.html
+[2026-06-11T19:43:04.298Z] [step 6] REGISTER page — attempting interactive/auto registration
+[2026-06-11T19:43:04.302Z] [handler] REGISTER state — extracting fields and requesting credentials
+[2026-06-11T19:43:04.391Z] Screenshot saved: screenshots/state_register.png
+[2026-06-11T19:43:04.403Z] HTML saved: html/state_register.html
+[2026-06-11T19:43:09.053Z] [handler] Received registration response
+[2026-06-11T19:43:09.060Z] [handler] Stored credentials to candidate-profile.json
+[2026-06-11T19:43:09.147Z] [handler] Email filled via: [data-automation-id="email"]
+[2026-06-11T19:43:09.222Z] [handler] Password filled
+[2026-06-11T19:43:09.289Z] [handler] Verify password filled via: [data-automation-id="verifyPassword"]
+[2026-06-11T19:43:09.289Z] [handler] Form filled, clicking Create Account...

@@ -1,0 +1,228 @@
+[2026-06-11T19:08:43.068Z] ═══════════════════════════════════════════════
+[2026-06-11T19:08:43.069Z]   AI Job Application Agent — Starting
+[2026-06-11T19:08:43.070Z]   URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T19:08:43.071Z] ═══════════════════════════════════════════════
+[2026-06-11T19:08:46.058Z] [step 1] Navigating to job URL...
+[2026-06-11T19:08:47.314Z] [step 1] Waiting for SPA stabilisation (5s)...
+[2026-06-11T19:08:53.160Z] [step 1] Navigate complete: "Careers"
+[2026-06-11T19:08:53.200Z] [step 1] Final URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T19:08:53.684Z] Screenshot saved: screenshots/01_initial.png
+[2026-06-11T19:08:53.722Z] HTML saved: html/01_initial.html
+[2026-06-11T19:08:53.730Z] [step 2] Checking for cookie banner...
+[2026-06-11T19:08:54.144Z] [step 2] Cookies accepted — clicked: "Accept Cookies"
+[2026-06-11T19:08:55.150Z] [step 3] Waiting for page to render...
+[2026-06-11T19:08:55.266Z] [step 3] Page rendered successfully
+[2026-06-11T19:08:55.276Z] [step 4] Detecting ATS...
+[2026-06-11T19:08:55.335Z] [step 4] ATS Detected: WORKDAY
+[2026-06-11T19:08:57.389Z] [step 5] Looking for Apply button...
+[2026-06-11T19:08:57.473Z] [actions] No Apply button found — may already be on application page
+[2026-06-11T19:08:57.474Z] 
+[step 6] ════ Page Loop Iteration 1 ════
+[2026-06-11T19:08:57.505Z] 
+─── PAGE CONTENT (first 3000 chars) ───────────────────────────────────
+[2026-06-11T19:08:57.506Z] Skip to main content
+Sign In
+Careers
+Search for Jobs
+Tell us About You
+Back to Job Posting
+Technical Support Engineer(Unix/Linux Administration, networking)
+current step 1 of 6
+Create Account/Sign In
+step 2 of 6
+Autofill with Resume
+step 3 of 6
+My Information
+step 4 of 6
+My Experience
+step 5 of 6
+Application Questions
+step 6 of 6
+Review
+Create Account
+
+Password Requirements:
+
+A numeric character
+A special character
+An uppercase character
+An alphabetic character
+A lowercase character
+A minimum of 8 characters
+Email Address*
+Password*
+Verify New Password*
+
+Privacy policy
+
+Note: You must AGREE to proceed.
+
+APAC Privacy Policy
+
+Australia & New Zealand Privacy Statement
+
+Brazil Práticas de Privacidade
+
+China Privacy Policy
+
+EMEA Privacy Statement
+
+Japan Privacy Policy
+
+Korea Privacy Policy
+
+Latin America Políticas de Privacidad 
+
+United States of America 
+
+Vietnam Privacy Policy  
+ 
+
+As of 25 May 2018, Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation – “GDPR”) has been applied.
+
+This document details the purpose and rules of processing of personal data by Motorola Solutions Group and your rights with regard to that data processing.
+
+Motorola Solutions’ Global Data Privacy Policy can be found here.
+
+INFORMATION ON PROCESSING PERSONAL DATA
+
+I. PERSONAL DATA CONTROLLER
+
+Motorola Solutions Inc. (500 W. Monroe, Chicago, IL 60661 USA) is the data controller for global recruitment portals and HR management programs related to internal administrative, operational, reporting and data collection and storage purposes. The company indicated in the recruitment advertisement (“Company” or “Employer”) is the administrator for recruiting locally, as well as all data transferred from Motorola Solutions Inc. and is managing the Employer's recruitment. A list of Motorola companies with address information is available via the following link. 
+
+To exercise one or more of your rights, please complete the form found here:
+
+To ask a question about these rights or about our Processing of your Personal Data, you can contact us via the following address: privacy1@motorolasolutions.com
+
+Our Global Privacy Policy is available here.
+
+II. PURPOSES AND LEGAL BASIS FOR PROCESSING 
+
+Purpose of personal data processing:
+
+1. Recruitment 
+
+Legal basis for processing:
+
+Taking steps to conclude a contract (Art. 6 paragraph 1 point b of the GDPR; in specific situations, Art. 9 paragraph 2 point b of the GDPR); fulfillment of a legal obligation (Art. 6 paragraph 1 point c of the GDPR in connection with Art. 221 of the Labor Code)
+
+2. Determination, investigation or defense against claims
+
+Legal basis for processing:
+
+Implemented related to the Company's legitimate interests (Art. 6 paragraph 1 point f of the GDPR)
+
+3. Transferring/sharing personal data within the 
+[2026-06-11T19:08:57.507Z] ────────────────────────────────────────────────────────────────────────
+
+[2026-06-11T19:08:57.508Z] [step 6] Detected page state: LOGIN
+[2026-06-11T19:08:57.938Z] Screenshot saved: screenshots/1_state_login.png
+[2026-06-11T19:08:57.956Z] HTML saved: html/1_state_login.html
+[2026-06-11T19:08:57.958Z] [step 6] LOGIN page — escalating to human
+[2026-06-11T19:08:57.959Z] [handler] LOGIN state — human sign-in required
+[2026-06-11T19:08:58.297Z] Screenshot saved: screenshots/state_login.png
+[2026-06-11T19:08:58.314Z] HTML saved: html/state_login.html
+[2026-06-11T19:11:58.919Z] [step 6] Looking for Next/Continue/Submit button...
+[2026-06-11T19:11:59.053Z] [actions] Clicking: button:has-text("Continue")
+[2026-06-11T19:11:59.353Z] [step 6] Advanced — waiting for next page...
+[2026-06-11T19:12:04.618Z] [step 2] Cookies accepted — clicked: "Continue"
+[2026-06-11T19:12:05.624Z] [step 3] Waiting for page to render...
+[2026-06-11T19:12:05.694Z] [step 3] Page rendered successfully
+[2026-06-11T19:12:05.695Z] 
+[step 6] ════ Page Loop Iteration 2 ════
+[2026-06-11T19:12:05.730Z] 
+─── PAGE CONTENT (first 3000 chars) ───────────────────────────────────
+[2026-06-11T19:12:05.731Z] Skip to main content
+Settings
+msadiqbasha777@gmail.com
+Careers
+Search for Jobs
+Candidate Home
+Job Alerts
+Back to Job Posting
+Technical Support Engineer(Unix/Linux Administration, networking)
+completed step 1 of 5
+Autofill with Resume
+current step 2 of 5
+My Information
+step 3 of 5
+My Experience
+step 4 of 5
+Application Questions
+step 5 of 5
+Review
+My Information
+* Indicates a required field
+How Did You Hear About Us?*
+0 items selected
+
+Error: The field How Did You Hear About Us? is required and must have a value.
+
+Loading
+Country*
+India
+Legal Name
+Prefix
+Mr
+Given Name(s)*
+
+Alert: Verify that the field Given Name(s) is correctly capitalized because it contains more than 2 capital letters.
+
+Family Name*
+
+Alert: Verify that the field Family Name is correctly capitalized because it contains more than 2 capital letters.
+
+Local Given Name(s)
+Local Family Name
+I have a preferred name
+Address
+Address Line 1*
+City*
+Postal Code*
+Email Address
+msadiqbasha777@gmail.com
+Phone
+Phone Device Type*
+Select One
+Country Phone Code*
+1 item selected, India (+91)
+
+India (+91)
+
+Phone Number*
+Phone Extension
+Back
+Save and Continue
+Follow Us
+© 2026 Workday, Inc. All rights reserved.
+[2026-06-11T19:12:05.732Z] ────────────────────────────────────────────────────────────────────────
+
+[2026-06-11T19:12:05.733Z] [step 6] Detected page state: APPLICATION
+[2026-06-11T19:12:06.294Z] Screenshot saved: screenshots/2_state_application.png
+[2026-06-11T19:12:06.357Z] HTML saved: html/2_state_application.html
+[2026-06-11T19:12:06.359Z] [step 6] APPLICATION form — starting field extraction
+[2026-06-11T19:12:06.362Z] [handler] APPLICATION state — extracting and filling fields
+[2026-06-11T19:12:07.271Z] Screenshot saved: screenshots/2_before_fill.png
+[2026-06-11T19:12:07.307Z] HTML saved: html/2_before_fill.html
+[2026-06-11T19:12:07.308Z] [step 5] Extracting form fields...
+[2026-06-11T19:12:07.367Z] [step 5] Found 14 fields
+[2026-06-11T19:12:07.369Z] [step 5] Mapping fields via LLM...
+[2026-06-11T19:12:07.372Z] [field-mapper] Mapping 14 fields (OpenAI → Gemini fallback)...
+[2026-06-11T19:12:11.718Z] [field-mapper] "How Did You Hear About Us?*" → "" [none]
+[2026-06-11T19:12:11.718Z] [field-mapper] "Given Name(s)*" → "" [none]
+[2026-06-11T19:12:11.719Z] [field-mapper] "Family Name*" → "" [none]
+[2026-06-11T19:12:11.720Z] [field-mapper] "Local Given Name(s)" → "" [none]
+[2026-06-11T19:12:11.720Z] [field-mapper] "Local Family Name" → "" [none]
+[2026-06-11T19:12:11.721Z] [field-mapper] Mapped 5/14
+[2026-06-11T19:12:14.347Z] [field-mapper] "Address Line 1*" → "" [none]
+[2026-06-11T19:12:14.348Z] [field-mapper] "City*" → "" [none]
+[2026-06-11T19:12:14.348Z] [field-mapper] "Postal Code*" → "" [none]
+[2026-06-11T19:12:14.349Z] [field-mapper] "Country Phone Code*" → "" [none]
+[2026-06-11T19:12:14.349Z] [field-mapper] "Phone Number*" → "" [none]
+[2026-06-11T19:12:14.350Z] [field-mapper] Mapped 10/14
+[2026-06-11T19:12:16.797Z] [field-mapper] "Phone Extension" → "" [none]
+[2026-06-11T19:12:16.799Z] [field-mapper] "Yes" → "" [none]
+[2026-06-11T19:12:16.805Z] [field-mapper] "I have a preferred name" → "" [none]
+[2026-06-11T19:12:16.807Z] [field-mapper] "" → "" [none]
+[2026-06-11T19:12:16.813Z] [field-mapper] Mapped 14/14
+[2026-06-11T19:12:16.827Z] [step 5] LLM couldn't map 14 field(s): How Did You Hear About Us?*, Given Name(s)*, Family Name*, Local Given Name(s), Local Family Name, Address Line 1*, City*, Postal Code*, Country Phone Code*, Phone Number*, Phone Extension, Yes, I have a preferred name, 

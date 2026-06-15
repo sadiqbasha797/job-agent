@@ -1,0 +1,10 @@
+[
+  {
+    "label": "Email address",
+    "type": "email",
+    "selector": "#tpt_loginUsername",
+    "required": true,
+    "options": [],
+    "placeholder": ""
+  }
+]

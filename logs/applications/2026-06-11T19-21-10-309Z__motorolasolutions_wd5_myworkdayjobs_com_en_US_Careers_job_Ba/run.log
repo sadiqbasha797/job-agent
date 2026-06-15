@@ -1,0 +1,54 @@
+[2026-06-11T19:21:10.312Z] ═══════════════════════════════════════════════
+[2026-06-11T19:21:10.314Z]   AI Job Application Agent — Starting
+[2026-06-11T19:21:10.315Z]   URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T19:21:10.319Z] ═══════════════════════════════════════════════
+[2026-06-11T19:21:12.561Z] [step 1] Navigating to job URL...
+[2026-06-11T19:21:13.802Z] [step 1] Waiting for SPA stabilisation (5s)...
+[2026-06-11T19:21:18.830Z] [step 1] Navigate complete: "Careers"
+[2026-06-11T19:21:18.832Z] [step 1] Final URL: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Technical-Support-Engineer-Unix-Linux-Administration--networking-_R64161/apply/autofillWithResume?source=LinkedIn
+[2026-06-11T19:21:18.976Z] Screenshot saved: screenshots/01_initial.png
+[2026-06-11T19:21:18.990Z] HTML saved: html/01_initial.html
+[2026-06-11T19:21:18.992Z] [step 2] Checking for cookie banner...
+[2026-06-11T19:21:19.162Z] [step 2] Cookies accepted — clicked: "Accept Cookies"
+[2026-06-11T19:21:20.170Z] [step 3] Waiting for page to render...
+[2026-06-11T19:21:20.217Z] [step 3] Page rendered successfully
+[2026-06-11T19:21:20.218Z] [step 4] Detecting ATS...
+[2026-06-11T19:21:20.244Z] [step 4] ATS Detected: WORKDAY
+[2026-06-11T19:21:21.549Z] [step 5] Looking for Apply button...
+[2026-06-11T19:21:21.607Z] [actions] No Apply button found — may already be on application page
+[2026-06-11T19:21:21.608Z] 
+[step 6] ════ Page Loop Iteration 1 ════
+[2026-06-11T19:21:21.661Z] 
+─── PAGE CONTENT (first 3000 chars) ───────────────────────────────────
+[2026-06-11T19:21:21.661Z] Skip to main content
+Sign In
+Careers
+Search for Jobs
+Tell us About You
+Back to Job Posting
+Technical Support Engineer(Unix/Linux Administration, networking)
+current step 1 of 6
+Create Account/Sign In
+step 2 of 6
+Autofill with Resume
+step 3 of 6
+My Information
+step 4 of 6
+My Experience
+step 5 of 6
+Application Questions
+step 6 of 6
+Review
+Follow Us
+© 2026 Workday, Inc. All rights reserved.
+[2026-06-11T19:21:21.663Z] ────────────────────────────────────────────────────────────────────────
+
+[2026-06-11T19:21:21.672Z] [step 6] Detected page state: REGISTER
+[2026-06-11T19:21:21.805Z] Screenshot saved: screenshots/1_state_register.png
+[2026-06-11T19:21:21.843Z] HTML saved: html/1_state_register.html
+[2026-06-11T19:21:21.850Z] [step 6] REGISTER page — attempting auto registration
+[2026-06-11T19:21:21.854Z] [handler] REGISTER state — attempting auto account creation
+[2026-06-11T19:21:21.960Z] [handler] ⚠️  Email field not found — continuing anyway
+[2026-06-11T19:21:22.037Z] [handler] Auto registration failed — escalating to human
+[2026-06-11T19:21:22.134Z] Screenshot saved: screenshots/state_register.png
+[2026-06-11T19:21:22.146Z] HTML saved: html/state_register.html

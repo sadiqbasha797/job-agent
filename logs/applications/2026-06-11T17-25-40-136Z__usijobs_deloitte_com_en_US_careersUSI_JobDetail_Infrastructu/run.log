@@ -1,0 +1,33 @@
+[2026-06-11T17:25:40.141Z] ═══════════════════════════════════════════════
+[2026-06-11T17:25:40.142Z]   AI Job Application Agent — Starting
+[2026-06-11T17:25:40.143Z]   URL: https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/Infrastructure-Engineer-II-Hyderabad/354387
+[2026-06-11T17:25:40.143Z] ═══════════════════════════════════════════════
+[2026-06-11T17:25:43.132Z] [step 1] Navigating to job URL...
+[2026-06-11T17:25:51.852Z] [step 1] Page loaded: "Infrastructure Engineer II - Hyderabad - - 354387"
+[2026-06-11T17:25:51.853Z] [step 1] Final URL:   https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/Infrastructure-Engineer-II-Hyderabad/354387
+[2026-06-11T17:25:52.398Z] Screenshot saved: 01_job_page.png
+[2026-06-11T17:25:52.400Z] [step 2] Detecting ATS...
+[2026-06-11T17:25:52.425Z] [step 2] ATS Detected: AVATURE
+[2026-06-11T17:25:53.465Z] [step 3] Checking for initial escalation triggers...
+[2026-06-11T17:25:53.520Z] [step 4] Looking for Apply button...
+[2026-06-11T17:25:53.535Z] [actions] Clicking Apply button: text=Apply Now
+[2026-06-11T17:25:56.261Z] [step 4] Waiting for application page to load...
+[2026-06-11T17:25:59.495Z] Screenshot saved: 03_after_apply_click.png
+[2026-06-11T17:25:59.496Z] [step 5] ── Application Page 1 ──
+[2026-06-11T17:25:59.524Z] [step 5] Extracting form fields...
+[2026-06-11T17:25:59.531Z] [step 5] Found 1 fields
+[2026-06-11T17:25:59.533Z] [step 5] Mapping fields via LLM...
+[2026-06-11T17:25:59.533Z] [field-mapper] Mapping 1 fields via LLM...
+[2026-06-11T17:26:00.427Z] [field-mapper] Mapped 1/1
+[2026-06-11T17:26:00.429Z] [step 5] LLM couldn't map 1 field(s): Email address
+[2026-06-11T17:29:01.124Z] [step 5] Executing form fill actions...
+[2026-06-11T17:29:01.325Z] Screenshot saved: page1_before_fill.png
+[2026-06-11T17:29:01.327Z] [actions] SKIP "Email address" — escalation flagged
+[2026-06-11T17:29:01.466Z] Screenshot saved: page1_after_fill.png
+[2026-06-11T17:29:01.468Z] [step 5] Looking for Next/Continue button...
+[2026-06-11T17:29:01.518Z] [step 5] No next button found — assuming form complete
+[2026-06-11T17:29:01.653Z] Screenshot saved: final_page.png
+[2026-06-11T17:29:01.660Z] 
+✅ Application pipeline completed
+[2026-06-11T17:29:01.663Z]    Pages processed: 1
+[2026-06-11T17:29:01.664Z]    Total fields:    1

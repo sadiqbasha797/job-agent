@@ -1,0 +1,16 @@
+[
+  {
+    "label": "Email address",
+    "type": "email",
+    "selector": "#tpt_loginUsername",
+    "required": true,
+    "options": [],
+    "placeholder": "",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "LLM error: 401 Incorrect API key provided: sk-...yo**********e.... You can find your API key at https://platform.openai.com/account/api-keys."
+    }
+  }
+]

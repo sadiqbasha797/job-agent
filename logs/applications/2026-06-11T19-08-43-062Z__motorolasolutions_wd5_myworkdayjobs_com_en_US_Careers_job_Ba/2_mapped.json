@@ -1,0 +1,218 @@
+[
+  {
+    "label": "How Did You Hear About Us?*",
+    "type": "text",
+    "selector": "#source--source",
+    "required": true,
+    "options": [],
+    "placeholder": "Search",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "Given Name(s)*",
+    "type": "text",
+    "selector": "#name--legalName--firstName",
+    "required": true,
+    "options": [],
+    "placeholder": "",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "Family Name*",
+    "type": "text",
+    "selector": "#name--legalName--lastName",
+    "required": true,
+    "options": [],
+    "placeholder": "",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "Local Given Name(s)",
+    "type": "text",
+    "selector": "#name--legalName--firstNameLocal",
+    "required": false,
+    "options": [],
+    "placeholder": "",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "Local Family Name",
+    "type": "text",
+    "selector": "#name--legalName--lastNameLocal",
+    "required": false,
+    "options": [],
+    "placeholder": "",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "Address Line 1*",
+    "type": "text",
+    "selector": "#address--addressLine1",
+    "required": true,
+    "options": [],
+    "placeholder": "",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "City*",
+    "type": "text",
+    "selector": "#address--city",
+    "required": true,
+    "options": [],
+    "placeholder": "",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "Postal Code*",
+    "type": "text",
+    "selector": "#address--postalCode",
+    "required": true,
+    "options": [],
+    "placeholder": "",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "Country Phone Code*",
+    "type": "text",
+    "selector": "#phoneNumber--countryPhoneCode",
+    "required": true,
+    "options": [],
+    "placeholder": "Search",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "Phone Number*",
+    "type": "text",
+    "selector": "#phoneNumber--phoneNumber",
+    "required": true,
+    "options": [],
+    "placeholder": "",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "Phone Extension",
+    "type": "text",
+    "selector": "#phoneNumber--extension",
+    "required": false,
+    "options": [],
+    "placeholder": "",
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "Yes",
+    "type": "radio",
+    "selector": "input[name=\"candidateIsPreviousWorker\"]",
+    "required": false,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "I have a preferred name",
+    "type": "checkbox",
+    "selector": "#name--preferredCheck",
+    "required": false,
+    "options": [
+      "true",
+      "false"
+    ],
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  },
+  {
+    "label": "",
+    "type": "checkbox",
+    "selector": "#ngnt9",
+    "required": false,
+    "options": [
+      "true",
+      "false"
+    ],
+    "mapping": {
+      "value": "",
+      "action": "skip",
+      "escalate": true,
+      "reason": "All LLMs failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+      "provider": "none"
+    }
+  }
+]
